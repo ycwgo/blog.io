@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/blog.io/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/blog.io/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/blog.io/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/blog.io/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/blog.io/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"ycwgo.github.io","root":"/blog.io/","images":"/blog.io/images","scheme":"Muse","darkmode":true,"version":"8.27.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/blog.io/js/config.js" defer></script>
+
+    <meta name="description" content="记录生活与学习">
+<meta property="og:type" content="website">
+<meta property="og:title" content="My Blog">
+<meta property="og:url" content="https://ycwgo.github.io/blog.io/index.html">
+<meta property="og:site_name" content="My Blog">
+<meta property="og:description" content="记录生活与学习">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:author" content="Your Name">
+<meta property="article:tag" content="博客,技术,生活">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://ycwgo.github.io/blog.io/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":true,"isPost":false,"lang":"zh-CN","comments":"","permalink":"","path":"index.html","title":""}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>My Blog</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+<script src="/blog.io/js/utils.js" defer></script><script src="/blog.io/js/motion.js" defer></script><script src="/blog.io/js/sidebar.js" defer></script><script src="/blog.io/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/blog.io/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/blog.io/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <h1 class="site-title">My Blog</h1>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">我的个人博客</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">Your Name</p>
+  <div class="site-description" itemprop="description">记录生活与学习</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/blog.io/archives/">
+          <span class="site-state-item-count">4</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">分类</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+        <span class="site-state-item-count">11</span>
+        <span class="site-state-item-name">标签</span>
+      </div>
+  </nav>
+</div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner index posts-expand">
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://ycwgo.github.io/blog.io/2026/05/26/%E4%BB%8A%E6%97%A5%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93-%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA%E4%B8%8ENginx%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog.io/images/avatar.gif">
+      <meta itemprop="name" content="Your Name">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="My Blog">
+      <meta itemprop="description" content="记录生活与学习">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | My Blog">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog.io/2026/05/26/%E4%BB%8A%E6%97%A5%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93-%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA%E4%B8%8ENginx%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5/" class="post-title-link" itemprop="url">今日工作总结-博客搭建与Nginx问题排查</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-05-26 16:32:49 / 修改时间：16:33:48" itemprop="dateCreated datePublished" datetime="2026-05-26T16:32:49+08:00">2026-05-26</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/blog.io/categories/%E6%8A%80%E6%9C%AF%E5%AE%9E%E8%B7%B5/" itemprop="url" rel="index"><span itemprop="name">技术实践</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="今日工作概述"><a href="#今日工作概述" class="headerlink" title="今日工作概述"></a>今日工作概述</h2><p>今天主要完成了两项工作：</p>
+<ol>
+<li><strong>个人博客网站搭建</strong>：使用 Hexo 静态博客框架 + NexT 主题，配置了可视化管理插件 hexo-admin，并创建了自动生成工作总结的 skill</li>
+<li><strong>Nginx 配置问题排查</strong>：帮助排查了 SPA 应用 hash routing 的代理配置问题，分析了 404 错误的原因</li>
+</ol>
+<h2 id="遇到的问题"><a href="#遇到的问题" class="headerlink" title="遇到的问题"></a>遇到的问题</h2><h3 id="问题一：不清楚博客部署方案"><a href="#问题一：不清楚博客部署方案" class="headerlink" title="问题一：不清楚博客部署方案"></a>问题一：不清楚博客部署方案</h3><p>最初认为博客必须有服务器才能让别人访问，不了解静态托管平台的免费方案。</p>
+<h3 id="问题二：静态博客缺少后台管理"><a href="#问题二：静态博客缺少后台管理" class="headerlink" title="问题二：静态博客缺少后台管理"></a>问题二：静态博客缺少后台管理</h3><p>Hexo 创建的文章没有网页端管理界面，只能通过命令行 <code>hexo new</code> 操作，不够直观便捷。</p>
+<h3 id="问题三：Hexo-服务端口冲突"><a href="#问题三：Hexo-服务端口冲突" class="headerlink" title="问题三：Hexo 服务端口冲突"></a>问题三：Hexo 服务端口冲突</h3><p>重启 Hexo 服务时，4000 端口被之前的进程占用，导致启动失败。</p>
+<h3 id="问题四：Nginx-SPA-代理返回-404"><a href="#问题四：Nginx-SPA-代理返回-404" class="headerlink" title="问题四：Nginx SPA 代理返回 404"></a>问题四：Nginx SPA 代理返回 404</h3><p>配置 <code>/subsite/al-omc</code> 的 hash routing 代理时，访问 <code>/subsite/al-omc/open-list</code> 返回 404，但 location 已经匹配成功（debug header 显示 matched）。</p>
+<h2 id="解决方案"><a href="#解决方案" class="headerlink" title="解决方案"></a>解决方案</h2><h3 id="博客方案选型"><a href="#博客方案选型" class="headerlink" title="博客方案选型"></a>博客方案选型</h3><p>对比三种方案后选择静态托管：</p>
+<table>
+<thead>
+<tr>
+<th>方案</th>
+<th>成本</th>
+<th>优点</th>
+<th>缺点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>静态博客（Hexo）</strong></td>
+<td>免费</td>
+<td>无需服务器、部署简单</td>
+<td>无动态后台</td>
+</tr>
+<tr>
+<td>动态博客（WordPress）</td>
+<td>需服务器</td>
+<td>功能全面、有后台</td>
+<td>维护成本</td>
+</tr>
+<tr>
+<td>云开发平台</td>
+<td>低成本</td>
+<td>支持动态功能</td>
+<td>有费用</td>
+</tr>
+</tbody></table>
+<p>最终选择：<strong>Hexo + GitHub Pages</strong></p>
+<h3 id="博客搭建完整流程"><a href="#博客搭建完整流程" class="headerlink" title="博客搭建完整流程"></a>博客搭建完整流程</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 安装 Hexo CLI</span></span><br><span class="line">npm install hexo-cli -g</span><br><span class="line"></span><br><span class="line"><span class="comment"># 初始化博客项目</span></span><br><span class="line"><span class="built_in">cd</span> D:/claude_code_file/blog_web</span><br><span class="line">hexo init .</span><br><span class="line">npm install</span><br><span class="line"></span><br><span class="line"><span class="comment"># 安装 NexT 主题</span></span><br><span class="line">npm install hexo-theme-next</span><br><span class="line"></span><br><span class="line"><span class="comment"># 配置 _config.yml</span></span><br><span class="line"><span class="comment"># theme: next</span></span><br><span class="line"><span class="comment"># language: zh-CN</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># 安装可视化管理插件</span></span><br><span class="line">npm install hexo-admin --save</span><br><span class="line"></span><br><span class="line"><span class="comment"># 启动服务</span></span><br><span class="line">hexo server</span><br></pre></td></tr></table></figure>
+
+<p>后台管理访问地址：<code>http://localhost:4000/admin</code></p>
+<h3 id="Nginx-问题分析"><a href="#Nginx-问题分析" class="headerlink" title="Nginx 问题分析"></a>Nginx 问题分析</h3><p><strong>关键发现</strong>：Hash routing 的 <code>#</code> 后内容不发送到服务器</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">请求流程：</span><br><span class="line">/subsite/al-omc/open-list </span><br><span class="line">→ rewrite 成 /#/open-list</span><br><span class="line">→ 发送到后端实际是 / （#后的内容被截断）</span><br><span class="line">→ 后端根路径返回 index.html ✅</span><br></pre></td></tr></table></figure>
+
+<p><strong>但资源路径有问题</strong>：</p>
+<figure class="highlight html"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">&lt;!-- HTML 中的相对路径 --&gt;</span></span><br><span class="line">src=&quot;./assets/index.js&quot;</span><br><span class="line"><span class="comment">&lt;!-- 浏览器基于当前 URL 解析 --&gt;</span></span><br><span class="line"><span class="comment">&lt;!-- /subsite/al-omc/assets/index.js ❌ 实际不存在 --&gt;</span></span><br></pre></td></tr></table></figure>
+
+<p><strong>解决方案</strong>：</p>
+<ul>
+<li>方案1：前端配置 <code>base: &#39;/subsite/al-omc/&#39;</code></li>
+<li>方案2：nginx 使用 <code>sub_filter</code> 替换相对路径为绝对路径</li>
+</ul>
+<h3 id="创建自动化-Skill"><a href="#创建自动化-Skill" class="headerlink" title="创建自动化 Skill"></a>创建自动化 Skill</h3><p>创建了 <code>daily-work-to-blog</code> skill，实现工作内容自动生成博客文章。</p>
+<p>Skill 位置：<code>C:\Users\ycw2lly\.claude\skills\daily-work-to-blog\SKILL.md</code></p>
+<h2 id="知识点总结"><a href="#知识点总结" class="headerlink" title="知识点总结"></a>知识点总结</h2><h3 id="1-静态博客-vs-动态博客核心区别"><a href="#1-静态博客-vs-动态博客核心区别" class="headerlink" title="1. 静态博客 vs 动态博客核心区别"></a>1. 静态博客 vs 动态博客核心区别</h3><table>
+<thead>
+<tr>
+<th>特性</th>
+<th>静态博客</th>
+<th>动态博客</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>内容创建</td>
+<td>命令行 <code>hexo new</code></td>
+<td>网页后台</td>
+</tr>
+<tr>
+<td>数据存储</td>
+<td>Markdown 文件</td>
+<td>数据库</td>
+</tr>
+<tr>
+<td>部署方式</td>
+<td>生成静态 HTML 上传</td>
+<td>服务器实时运行</td>
+</tr>
+<tr>
+<td>成本</td>
+<td>免费</td>
+<td>需服务器费用</td>
+</tr>
+</tbody></table>
+<h3 id="2-Hash-Routing-原理"><a href="#2-Hash-Routing-原理" class="headerlink" title="2. Hash Routing 原理"></a>2. Hash Routing 原理</h3><ul>
+<li>URL 中 <code>#</code> 后面的内容称为 hash</li>
+<li>Hash 只在浏览器端处理，<strong>不会发送到服务器</strong></li>
+<li>服务器只需要返回 SPA 的入口 HTML</li>
+<li>前端 JS 解析 hash 并渲染对应页面</li>
+</ul>
+<h3 id="3-Nginx-proxy-pass-配置要点"><a href="#3-Nginx-proxy-pass-配置要点" class="headerlink" title="3. Nginx proxy_pass 配置要点"></a>3. Nginx proxy_pass 配置要点</h3><figure class="highlight nginx"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="section">location</span> /subsite/al-omc &#123;</span><br><span class="line">    <span class="comment"># rewrite 后的路径会附加到 proxy_pass URL</span></span><br><span class="line">    <span class="attribute">rewrite</span><span class="regexp"> ^/subsite/al-omc(?:/(.*))?$</span> /<span class="comment">#/$1 break;</span></span><br><span class="line">    proxy_pass https://192.168.12.147:8443;</span><br><span class="line">    </span><br><span class="line">    <span class="comment"># 关键：处理相对路径问题</span></span><br><span class="line">    <span class="attribute">sub_filter</span> <span class="string">&#x27;src=&quot;./&#x27;</span> <span class="string">&#x27;src=&quot;/&#x27;</span>;</span><br><span class="line">    <span class="attribute">sub_filter</span> <span class="string">&#x27;href=&quot;./&#x27;</span> <span class="string">&#x27;href=&quot;/&#x27;</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="4-Hexo-目录结构"><a href="#4-Hexo-目录结构" class="headerlink" title="4. Hexo 目录结构"></a>4. Hexo 目录结构</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">blog_web/</span><br><span class="line">├── source/</span><br><span class="line">│   └── _posts/          # 文章目录</span><br><span class="line">├── themes/              # 主题目录</span><br><span class="line">├── public/              # 生成的静态文件</span><br><span class="line">├── scaffolds/           # 文章模板</span><br><span class="line">└── _config.yml          # 主配置文件</span><br></pre></td></tr></table></figure>
+
+<h3 id="5-Hexo-常用命令速查"><a href="#5-Hexo-常用命令速查" class="headerlink" title="5. Hexo 常用命令速查"></a>5. Hexo 常用命令速查</h3><table>
+<thead>
+<tr>
+<th>命令</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>hexo init</code></td>
+<td>初始化博客</td>
+</tr>
+<tr>
+<td><code>hexo new &quot;标题&quot;</code></td>
+<td>创建文章</td>
+</tr>
+<tr>
+<td><code>hexo generate</code></td>
+<td>生成静态文件</td>
+</tr>
+<tr>
+<td><code>hexo server</code></td>
+<td>本地预览（默认4000端口）</td>
+</tr>
+<tr>
+<td><code>hexo deploy</code></td>
+<td>部署到远程</td>
+</tr>
+</tbody></table>
+<h2 id="后续计划"><a href="#后续计划" class="headerlink" title="后续计划"></a>后续计划</h2><ol>
+<li>配置 GitHub Pages 部署，实现公开访问</li>
+<li>自定义 NexT 主题风格（配色、头像、侧边栏）</li>
+<li>配置 Giscus 评论系统</li>
+<li>接入 Google Analytics 访问统计</li>
+<li>如有域名，绑定自定义域名</li>
+</ol>
+<hr>
+<p><em>本文由 Claude 自动生成</em></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://ycwgo.github.io/blog.io/2026/05/26/%E4%BB%8A%E6%97%A5%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93-Hexo%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog.io/images/avatar.gif">
+      <meta itemprop="name" content="Your Name">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="My Blog">
+      <meta itemprop="description" content="记录生活与学习">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | My Blog">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog.io/2026/05/26/%E4%BB%8A%E6%97%A5%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93-Hexo%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/" class="post-title-link" itemprop="url">今日工作总结-Hexo博客搭建</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-05-26 16:28:57 / 修改时间：16:30:25" itemprop="dateCreated datePublished" datetime="2026-05-26T16:28:57+08:00">2026-05-26</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/blog.io/categories/%E6%8A%80%E6%9C%AF%E5%AE%9E%E8%B7%B5/" itemprop="url" rel="index"><span itemprop="name">技术实践</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="今日工作概述"><a href="#今日工作概述" class="headerlink" title="今日工作概述"></a>今日工作概述</h2><p>今天成功搭建了一个个人博客网站，使用 Hexo 静态博客框架 + NexT 主题 + GitHub Pages 部署方案。同时安装了 hexo-admin 插件实现可视化文章管理，并创建了一个自动生成工作总结博客的 skill。</p>
+<h2 id="遇到的问题"><a href="#遇到的问题" class="headerlink" title="遇到的问题"></a>遇到的问题</h2><h3 id="1-不了解博客网站的部署方案"><a href="#1-不了解博客网站的部署方案" class="headerlink" title="1. 不了解博客网站的部署方案"></a>1. 不了解博客网站的部署方案</h3><p>最初不清楚如何让别人访问博客，误以为必须有服务器才能部署网站。</p>
+<h3 id="2-静态博客没有后台管理界面"><a href="#2-静态博客没有后台管理界面" class="headerlink" title="2. 静态博客没有后台管理界面"></a>2. 静态博客没有后台管理界面</h3><p>发现 Hexo 生成的博客没有网页端的文章创建按钮，需要用命令行 <code>hexo new</code> 来创建文章，操作不够便捷。</p>
+<h3 id="3-服务器端口冲突"><a href="#3-服务器端口冲突" class="headerlink" title="3. 服务器端口冲突"></a>3. 服务器端口冲突</h3><p>重启 Hexo 服务时，之前的进程占用了 4000 端口，导致启动失败。</p>
+<h2 id="解决方案"><a href="#解决方案" class="headerlink" title="解决方案"></a>解决方案</h2><h3 id="方案对比与选型"><a href="#方案对比与选型" class="headerlink" title="方案对比与选型"></a>方案对比与选型</h3><p>对比了三种博客方案后，选择了静态托管方案：</p>
+<table>
+<thead>
+<tr>
+<th>方案</th>
+<th>成本</th>
+<th>维护难度</th>
+<th>适用场景</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>静态博客（Hexo&#x2F;Hugo）</td>
+<td>免费</td>
+<td>低</td>
+<td>技术博客、个人记录</td>
+</tr>
+<tr>
+<td>动态博客（WordPress）</td>
+<td>需服务器</td>
+<td>中</td>
+<td>需后台管理、评论系统</td>
+</tr>
+<tr>
+<td>云开发平台</td>
+<td>低成本</td>
+<td>低</td>
+<td>需动态功能</td>
+</tr>
+</tbody></table>
+<p>最终选择 <strong>Hexo + GitHub Pages</strong> 方案。</p>
+<h3 id="博客搭建步骤"><a href="#博客搭建步骤" class="headerlink" title="博客搭建步骤"></a>博客搭建步骤</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 1. 安装 Hexo CLI</span></span><br><span class="line">npm install hexo-cli -g</span><br><span class="line"></span><br><span class="line"><span class="comment"># 2. 初始化博客</span></span><br><span class="line"><span class="built_in">cd</span> D:/claude_code_file/blog_web</span><br><span class="line">hexo init .</span><br><span class="line">npm install</span><br><span class="line"></span><br><span class="line"><span class="comment"># 3. 安装 NexT 主题</span></span><br><span class="line">npm install hexo-theme-next</span><br><span class="line"></span><br><span class="line"><span class="comment"># 4. 配置主题（修改 _config.yml）</span></span><br><span class="line">theme: next</span><br><span class="line">language: zh-CN</span><br><span class="line"></span><br><span class="line"><span class="comment"># 5. 安装可视化管理插件</span></span><br><span class="line">npm install hexo-admin --save</span><br><span class="line"></span><br><span class="line"><span class="comment"># 6. 启动本地服务</span></span><br><span class="line">hexo server</span><br></pre></td></tr></table></figure>
+
+<h3 id="端口冲突解决"><a href="#端口冲突解决" class="headerlink" title="端口冲突解决"></a>端口冲突解决</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 停止占用端口的进程后重新启动</span></span><br><span class="line">hexo server</span><br></pre></td></tr></table></figure>
+
+<h3 id="创建自动化-skill"><a href="#创建自动化-skill" class="headerlink" title="创建自动化 skill"></a>创建自动化 skill</h3><p>创建了一个 <code>daily-work-to-blog</code> skill，可以自动将工作内容总结成博客文章。</p>
+<h2 id="知识点总结"><a href="#知识点总结" class="headerlink" title="知识点总结"></a>知识点总结</h2><h3 id="1-静态博客-vs-动态博客"><a href="#1-静态博客-vs-动态博客" class="headerlink" title="1. 静态博客 vs 动态博客"></a>1. 静态博客 vs 动态博客</h3><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>特点</th>
+<th>数据存储</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>静态博客</td>
+<td>预生成 HTML，免费托管</td>
+<td>Markdown 文件</td>
+</tr>
+<tr>
+<td>动态博客</td>
+<td>实时渲染，有后台</td>
+<td>数据库</td>
+</tr>
+</tbody></table>
+<h3 id="2-托管平台选择"><a href="#2-托管平台选择" class="headerlink" title="2. 托管平台选择"></a>2. 托管平台选择</h3><ul>
+<li><strong>GitHub Pages</strong>: 完全免费，稳定，域名 <code>username.github.io</code></li>
+<li><strong>Vercel</strong>: 国内访问更快，部署更智能</li>
+<li><strong>Netlify</strong>: 功能全面</li>
+</ul>
+<h3 id="3-Hexo-常用命令"><a href="#3-Hexo-常用命令" class="headerlink" title="3. Hexo 常用命令"></a>3. Hexo 常用命令</h3><table>
+<thead>
+<tr>
+<th>命令</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>hexo init</code></td>
+<td>初始化博客</td>
+</tr>
+<tr>
+<td><code>hexo new &quot;标题&quot;</code></td>
+<td>创建文章</td>
+</tr>
+<tr>
+<td><code>hexo generate</code></td>
+<td>生成静态文件</td>
+</tr>
+<tr>
+<td><code>hexo server</code></td>
+<td>本地预览</td>
+</tr>
+<tr>
+<td><code>hexo deploy</code></td>
+<td>部署到远程</td>
+</tr>
+</tbody></table>
+<h3 id="4-文章目录结构"><a href="#4-文章目录结构" class="headerlink" title="4. 文章目录结构"></a>4. 文章目录结构</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">blog_web/</span><br><span class="line">├── source/</span><br><span class="line">│   └── _posts/          # 文章存放目录</span><br><span class="line">│       ├── 文章1.md</span><br><span class="line">│       └── 文章2.md</span><br><span class="line">├── themes/              # 主题目录</span><br><span class="line">├── public/              # 生成的静态文件</span><br><span class="line">└── _config.yml          # 配置文件</span><br></pre></td></tr></table></figure>
+
+<h3 id="5-hexo-admin-后台"><a href="#5-hexo-admin-后台" class="headerlink" title="5. hexo-admin 后台"></a>5. hexo-admin 后台</h3><p>访问 <code>http://localhost:4000/admin</code> 可进行：</p>
+<ul>
+<li>新建&#x2F;编辑文章</li>
+<li>管理分类标签</li>
+<li>发布&#x2F;草稿管理</li>
+</ul>
+<h2 id="后续计划"><a href="#后续计划" class="headerlink" title="后续计划"></a>后续计划</h2><ol>
+<li>配置 GitHub Pages 部署，让博客可以公开访问</li>
+<li>自定义主题风格（配色、头像、菜单）</li>
+<li>配置评论系统（Giscus）</li>
+<li>绑定自定义域名（如有）</li>
+</ol>
+<hr>
+<p><em>本文由 Claude 自动生成</em></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://ycwgo.github.io/blog.io/2026/05/26/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog.io/images/avatar.gif">
+      <meta itemprop="name" content="Your Name">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="My Blog">
+      <meta itemprop="description" content="记录生活与学习">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | My Blog">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog.io/2026/05/26/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2/" class="post-title-link" itemprop="url">我的第一篇博客</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-05-26 16:02:15 / 修改时间：16:02:53" itemprop="dateCreated datePublished" datetime="2026-05-26T16:02:15+08:00">2026-05-26</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/blog.io/categories/%E7%94%9F%E6%B4%BB/" itemprop="url" rel="index"><span itemprop="name">生活</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="欢迎来到我的博客"><a href="#欢迎来到我的博客" class="headerlink" title="欢迎来到我的博客"></a>欢迎来到我的博客</h2><p>这是我用 Hexo 搭建的第一篇博客文章。</p>
+<h3 id="关于我"><a href="#关于我" class="headerlink" title="关于我"></a>关于我</h3><ul>
+<li>热爱技术</li>
+<li>热爱生活</li>
+<li>正在学习中…</li>
+</ul>
+<h3 id="博客搭建记录"><a href="#博客搭建记录" class="headerlink" title="博客搭建记录"></a>博客搭建记录</h3><ol>
+<li>使用 Hexo 框架</li>
+<li>NexT 主题</li>
+<li>部署到 GitHub Pages</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">hexo new <span class="string">&quot;文章标题&quot;</span></span><br><span class="line">hexo generate</span><br><span class="line">hexo deploy</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>人生就像一场旅行，不在乎目的地，在乎的是沿途的风景。</p>
+</blockquote>
+<hr>
+<p>感谢访问！🎉</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://ycwgo.github.io/blog.io/2026/05/26/hello-world/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog.io/images/avatar.gif">
+      <meta itemprop="name" content="Your Name">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="My Blog">
+      <meta itemprop="description" content="记录生活与学习">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | My Blog">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog.io/2026/05/26/hello-world/" class="post-title-link" itemprop="url">Hello World</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-05-26 15:28:19" itemprop="dateCreated datePublished" datetime="2026-05-26T15:28:19+08:00">2026-05-26</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>Welcome to <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
+<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/writing.html">Writing</a></p>
+<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/server.html">Server</a></p>
+<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/generating.html">Generating</a></p>
+<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Your Name</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>
